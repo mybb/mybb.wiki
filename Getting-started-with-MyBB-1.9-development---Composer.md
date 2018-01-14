@@ -22,7 +22,7 @@ Now that you've installed Composer on your system, you can install the libraries
 - Laravel's routing package (`illuminate/routing`)
 - Twig (`twig/twig`)
 
-To install all of these dependencies, run the following command form the MyBB root:
+To install all of these dependencies, run the following command from the MyBB root:
 
 ```
 composer install
@@ -31,3 +31,13 @@ composer install
 This will create the directory `inc/vendor` and fill it with several files and folders including `inc/vendor/autoload.php` and `inc/vendor/twig/`.
 
 The version that is installed will be the same for all developers working on MyBB 1.9 thanks to the [`composer.lock`](https://github.com/mybb/mybb/blob/develop/1.9/composer.lock) file which specifies exact versions of packages to use.
+
+## Adding a new dependency
+
+The easiest way to add a new dependency is to do so via the command line. First of all, find the name of the dependency on [Packagist](https://packagist.org/). For the purpose of this post, I've chosen to install [the Laravel translation package `illuminate/translation`](https://packagist.org/packages/illuminate/translation). You can easily install the dependency by running the command found below the package title on the Packagist page. For example:
+
+```
+composer require illuminate/translation
+```
+
+This will add the dependency to the `composer.json` file and actually download the package itself into the `inc/vendor` folder for you. The library will be available via the autoloader (`inc/vendor/autoload.php`) and available to use straight away with no further effort.
