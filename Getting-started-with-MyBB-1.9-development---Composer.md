@@ -1,0 +1,33 @@
+# Getting started with MyBB 1.9 development - Composer
+
+In MyBB 1.9, we're introducing [Composer](https://getcomposer.org/) to help us manage third party libraries and autoload classes. In the past, we copied third party dependencies into the `inc/3rdparty` folder. This made managing library updates difficult.
+
+## What is Composer?
+
+Composer is a tool to manage dependencies in PHP projects. It allows us to define a list of packages that MyBB depends on and then manages installing and updating those dependencies automatically.
+
+## Installing the Composer command line tool on your system
+
+To start working with Composer and installing/updating packages, you need to install the Composer tool on your system. You can either install Composer in a path local to a copy of the MyBB repository that you're working on, or you can install it globally. In this post, we'll be installing it locally as it's useful to have a single copy that you can use across multiple projects.
+
+The download and install process is [fully documented on the Composer website](https://getcomposer.org/download/). The easiest way is to run the commands from the top of that page, which we haven't copied below as the file hash of the Composer package changes with every new version release they make.
+
+## Installing the MyBB dependencies
+
+Now that you've installed Composer on your system, you can install the libraries that MyBB 1.9 depends on using it. Dependencies are installed in [the `composer.json` file](https://github.com/mybb/mybb/blob/develop/1.9/composer.json) found in the root of the MyBB directory. At the time of writing, we depend upon the following libraries:
+
+- PHP version 7.0 or newer
+- Laravel's container package (`illuminate/container`)
+- Laravel's events package (`illuminate/events`)
+- Laravel's routing package (`illuminate/routing`)
+- Twig (`twig/twig`)
+
+To install all of these dependencies, run the following command form the MyBB root:
+
+```
+composer install
+```
+
+This will create the directory `inc/vendor` and fill it with several files and folders including `inc/vendor/autoload.php` and `inc/vendor/twig/`.
+
+The version that is installed will be the same for all developers working on MyBB 1.9 thanks to the [`composer.lock`](https://github.com/mybb/mybb/blob/develop/1.9/composer.lock) file which specifies exact versions of packages to use.
