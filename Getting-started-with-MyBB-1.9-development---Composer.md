@@ -4,8 +4,8 @@
 1. [MyBB with Composer](#mybb-with-composer)
 1. [What is Composer?](#what-is-composer)
 2. [Installing and getting Composer on your machine](#installing-and-getting-composer-on-your-machine)
-3. [Installing Dependencies](#installing-dependencies)
-4. [Adding new Dependencies](#adding-new-dependencies) 
+3. [Installing Dependencies](#installing-the-mybb-dependencies)
+4. [Adding new Dependencies](#adding-a-new-dependencies) 
 
 
 ### MyBB with Composer
@@ -18,7 +18,7 @@ In MyBB 1.9, we're introducing [Composer](https://getcomposer.org/) to help us m
 Composer is a tool to manage dependencies in PHP projects, though this is not limited to PHP, Composer is designed specifically for use with PHP, similar to how Ruby has Gems. It allows us to define a list of packages that MyBB depends on and then manages installing and updating those dependencies automatically.
 
 
-### Installing the Composer command line tool on your system
+### Installing and getting Composer on your machine
 
 To start working with Composer and installing/updating packages, you need to install the Composer tool on your system. You can either install Composer in a path local to a copy of the MyBB repository that you're working on, or you can install it globally. In this post, we'll be installing it locally as it's useful to have a single copy that you can use across multiple projects.
 
@@ -45,7 +45,7 @@ This will create the directory `inc/vendor` and fill it with several files and f
 
 The version that is installed will be the same for all developers working on MyBB 1.9 thanks to the [`composer.lock`](https://github.com/mybb/mybb/blob/develop/1.9/composer.lock) file which specifies exact versions of packages to use.
 
-### Adding a new dependency
+### Adding new Dependencies
 
 The easiest way to add a new dependency is to do so via the command line. First of all, find the name of the dependency on [Packagist](https://packagist.org/). For the purpose of this post, I've chosen to install [the Laravel translation package `illuminate/translation`](https://packagist.org/packages/illuminate/translation). You can easily install the dependency by running the command found below the package title on the Packagist page. For example:
 
