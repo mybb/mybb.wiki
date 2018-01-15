@@ -5,7 +5,7 @@
 1. [What is Composer?](#what-is-composer)
 2. [Installing and getting Composer on your machine](#installing-and-getting-composer-on-your-machine)
 3. [Installing Dependencies](#installing-the-mybb-dependencies)
-4. [Adding new Dependencies](#adding-a-new-dependencies) 
+4. [Adding new Dependencies](#adding-new-dependencies) 
 
 
 ### MyBB with Composer
