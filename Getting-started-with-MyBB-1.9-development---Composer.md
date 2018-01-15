@@ -1,4 +1,4 @@
-# Getting started with MyBB 1.9 development
+# Getting started with MyBB 1.9 development - Composer
 
 ## Contents
 1. [MyBB with Composer](#mybb-with-composer)
