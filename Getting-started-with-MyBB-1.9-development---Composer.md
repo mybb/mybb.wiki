@@ -27,7 +27,7 @@ The download and install process is [fully documented on the Composer website](h
 
 ### Installing the MyBB dependencies
 
-Now that you've installed Composer on your system, you can install the libraries that MyBB 1.9 depends on. Dependencies are installed in [the `composer.json` file](https://github.com/mybb/mybb/blob/develop/1.9/composer.json) found in the root of the MyBB directory. At the time of writing, we depend upon the following libraries:
+Now that you've installed Composer on your system, you can install the libraries that MyBB 1.9 depends on. Dependencies are installed in [the `composer.json` file](https://github.com/mybb/mybb/blob/dev-1.9/composer.json) found in the root of the MyBB directory. At the time of writing, we depend upon the following libraries:
 
 - PHP version 7.0 or newer
 - Laravels container package [(`illuminate/container`)](https://github.com/illuminate/container)
@@ -43,7 +43,7 @@ composer install
 
 This will create the directory `inc/vendor` and fill it with several files and folders including `inc/vendor/autoload.php` and `inc/vendor/twig/`.
 
-The version that is installed will be the same for all developers working on MyBB 1.9 thanks to the [`composer.lock`](https://github.com/mybb/mybb/blob/develop/1.9/composer.lock) file which specifies exact versions of packages to use.
+The version that is installed will be the same for all developers working on MyBB 1.9 thanks to the [`composer.lock`](https://github.com/mybb/mybb/blob/dev-1.9/composer.lock) file which specifies exact versions of packages to use.
 
 ### Adding new Dependencies
 
