@@ -45,3 +45,21 @@ From: https://discord.com/channels/215876847634743296/378987603325747201/9926732
 
 "[quote]text[/quote] is hard coded instead of using templates like [quote=username]text[/quote], no idea why. If we can customize the quote with username we should be able to customize the one without it...
 Line 857"
+
+***
+
+From: https://discord.com/channels/215876847634743296/215877079911104522/1020730741866381483
+
+(This applies to 1.8 as well as 1.9).
+
+Adding a key on the `uid` column in the `awaitingactivation` table greatly speeds up queries that otherwise take tens of seconds to run when this table has many entries in it (thousands).
+
+***
+
+From: https://discord.com/channels/215876847634743296/215877079911104522/1020795385771470908
+
+"It's worth pointing out that when you manage groups > list all users in a group
+if you select all users (on the current page) and perform an action... then the admin page goes back to main user list...
+not the group you were currently working on...
+So I deleted a bunch of accounts from an undesirable group... that worked
+except the next time I "selected all users"... well that wasn't users from that group anymore 😦"
