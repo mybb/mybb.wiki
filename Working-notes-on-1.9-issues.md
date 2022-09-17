@@ -82,3 +82,11 @@ That's a neat feature I guess, but it can be confusing as people usually expect 
 the forum says "you will do this action on "X" accounts, are you sure you wanna proceed ?
 
 Maybe it could display usernames as a list on that screen, that would pop up more clearly in people's mind maybe ?"
+
+***
+
+(As above).
+
+From: https://discord.com/channels/215876847634743296/215877079911104522/1020805023002804244 and the ensuing discussion in the next few messages.
+
+Descriptions aren't shown for forum categories on the admin/index.php?module=forum-management page.
