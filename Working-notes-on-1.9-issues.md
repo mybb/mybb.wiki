@@ -58,6 +58,8 @@ Adding a key on the `uid` column in the `awaitingactivation` table greatly speed
 
 ***
 
+(Again, this applies to 1.8 as well as 1.9).
+
 From: https://discord.com/channels/215876847634743296/215877079911104522/1020795385771470908
 
 "It's worth pointing out that when you manage groups > list all users in a group
@@ -65,3 +67,18 @@ if you select all users (on the current page) and perform an action... then the 
 not the group you were currently working on...
 So I deleted a bunch of accounts from an undesirable group... that worked
 except the next time I "selected all users"... well that wasn't users from that group anymore 😦"
+
+***
+
+(As above).
+
+From: https://discord.com/channels/215876847634743296/215877079911104522/1020796179564482661 including excerpts from the short conversation that ensued.
+
+"when you select multiple users and move around the user list... the forum retains in memory everyone you selected
+That's a neat feature I guess, but it can be confusing as people usually expect webpages to only interact with stuff currently displayed...
+
+[...]
+
+the forum says "you will do this action on "X" accounts, are you sure you wanna proceed ?
+
+Maybe it could display usernames as a list on that screen, that would pop up more clearly in people's mind maybe ?"
