@@ -1,5 +1,7 @@
 Feel free to create issues/PRs for these where they don't already exist.
 
+Also note that a separate list (potentially with overlaps) is being maintained in the Community Forums thread [1.9 dev Errors and strange behaviors](https://community.mybb.com/thread-236516.html).
+
 ***
 
 Do we still need the `alt_trow()` function in `inc/functions.php` given that we have an alternative in `inc/src/Twig/Extensions/ThemeExtension.php`?
