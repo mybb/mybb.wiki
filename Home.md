@@ -1,1 +1,1 @@
-Please see the [MyBB Documentation](http://docs.mybb.com).
+Please also see the [MyBB Documentation](http://docs.mybb.com).
