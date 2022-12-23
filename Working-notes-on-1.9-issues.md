@@ -99,7 +99,7 @@ Descriptions aren't shown for forum categories on the admin/index.php?module=for
 
 # TODO list derived from Laird's local copy re the 1.9 theme system
 
-## The main stuff:
+## The main stuff
 
 * Implement theme update functionality (the equivalent/adaptation of Find Updated Templates): append this to the end of the upgrade procedures for both core and original themes, with the possibility to defer. Provide a means of conflict resolution as described in the current version of the spec.
 
@@ -110,7 +110,7 @@ Descriptions aren't shown for forum categories on the admin/index.php?module=for
 
   * When duplicating a theme as a board theme, apply all plugin mods to it BUT only for mods which hadn't already been applied to the theme from which it's being derived (explicitly, such that it has a copy of the modified template).
 
-## The miscellaneous stuff:
+## The miscellaneous stuff
 
 * [Moved from "main stuff" to here as its main sub-items have already been implemented (and thus are not shown):] Implement install/upgrade procedures for core themes, for original themes, and for plugins. For core, the install/upgrade procedure is triggered by navigating to `install/index.php`. For original themes and for plugins, it is triggered by uploading a new/updated theme/plugin archive in ZIP format to the ACP's theme/plugin page as appropriate. With respect to themelets, the procedure is as follows:
 
@@ -182,19 +182,26 @@ Descriptions aren't shown for forum categories on the admin/index.php?module=for
 
 * Rename the `storage` directory to `data` per the spec, according to dvz here: https://discord.com/channels/215876847634743296/386813535176622080/1054345230238896158
 
-## The "helpful extras" stuff:
+## The "helpful extras" stuff
 
-* Revise the changes to `inc/functions_user.php` in commit [0ccda19](https://github.com/mybb/mybb/pull/4601/commits/0ccda1967eb279932dc0c20abc4ed9ad9235e32f) - per (this Discord message](https://discord.com/channels/215876847634743296/378987603325747201/1050178638198341713). Namely (untested), replace:
+* Revise the changes to `inc/functions_user.php` in commit [0ccda19](https://github.com/mybb/mybb/pull/4601/commits/0ccda1967eb279932dc0c20abc4ed9ad9235e32f) - per [this Discord message](https://discord.com/channels/215876847634743296/378987603325747201/1050178638198341713). Namely (untested), replace:
+```php
         $hashDriver = \MyBB\app('hash')->driver($parameters['user']['password_algorithm']);
+```
 with:
+```php
         $pwd_alg = empty($parameters['user']['password_algorithm']) ? 'mybb' : $parameters['user']['password_algorithm'];
         $hashDriver = \MyBB\app('hash')->driver($pwd_alg);
+```
 and then remove the code I've added:
+```php
         if (!$result && user_password_needs_rehash($user)) {
             // Support older password hashing in case of upgrading from 1.8.x to 1.9.x
             $hash = md5(md5($user['salt']).md5($password));
             $result = my_hash_equals($user['password'], $hash);
         }
+```
+
 * Consider whether:
 
   * We need to (can/should) call `check_template()` prior to saving templates to the filesystem.
